@@ -1,0 +1,69 @@
+/**
+ * These arguments were used when this file was generated. They will be automatically applied on subsequent loads
+ * via the GUI or CLI. Run CLI with '--help' for additional information on how to override these arguments.
+ * @cliArgs --device "F28003x" --package "100PZ" --part "F28003x_100PZ" --product "powerSUITE@3.00.00.00"
+ * @v2CliArgs --device "TMS320F280039C" --package "100PZ" --product "powerSUITE@3.00.00.00"
+ * @versions {"tool":"1.21.1+3771"}
+ */
+
+/**
+ * Import the modules used in this configuration.
+ */
+const TIDA_010054 = scripting.addModule("/devkits/TIDA_010054/TIDA_010054");
+
+/**
+ * Write custom configuration values to the imported modules.
+ */
+// INCR_BUILD
+TIDA_010054.LAB_Index = 2;
+
+// Control Running On
+TIDA_010054.ControlISRCore = 1;
+
+// Tuning
+TIDA_010054.Tuning = 2;
+
+// Comp Number
+TIDA_010054.COMP_NUM = 1;
+
+// Comp Style
+TIDA_010054.Style = 12;
+
+// SFRA Type
+TIDA_010054.SFRA_Type = 2;
+
+// ISR2 Frequency
+TIDA_010054.ISR2_Freq = 10000;
+
+// Switching Freq (Fsw in kHz)
+TIDA_010054.NOMINAL_PWM_SWITCHING_FREQUENCY_kHz = 100;
+
+// PWM Deadband
+TIDA_010054.PRIM_PWM_DEADBAND_RED_NS = 300;
+TIDA_010054.PRIM_PWM_DEADBAND_FED_NS = 300;
+TIDA_010054.SEC_PWM_DEADBAND_RED_NS = 300;
+TIDA_010054.SEC_PWM_DEADBAND_FED_NS = 300;
+
+// Max Vbus and Trip (V)
+TIDA_010054.VPRIM_MAX_SENSE = 1047.6;
+TIDA_010054.VPRIM_TRIP_LIMIT = 1000.0;
+TIDA_010054.VSEC_MAX_SENSE = 826.8;
+TIDA_010054.VSEC_TRIP_LIMIT  = 550.0;
+TIDA_010054.VBAT_MAX_SENSE = 1910.9;
+
+
+// Max (+-Amp)
+TIDA_010054.IPRIM_MAX_SENSE = 16.7;
+TIDA_010054.ISEC_MAX_SENSE = 41.7;
+TIDA_010054.IPRIM_TANK_MAX_SENSE = 66;
+TIDA_010054.ISEC_TANK_MAX_SENSE = 66;
+
+// Current and voltage reference (+- Amp , V)
+TIDA_010054.VSEC_NOMINAL = 50;
+TIDA_010054.ISEC_NOMINAL = 1;
+
+// Trip Set (+-Amp)
+TIDA_010054.IPRIM_TRIP_LIMIT = 2;
+TIDA_010054.ISEC_TRIP_LIMIT = 5;
+TIDA_010054.IPRIM_TANK_TRIP_LIMIT = 40;
+TIDA_010054.ISEC_TANK_TRIP_LIMIT = 60;
